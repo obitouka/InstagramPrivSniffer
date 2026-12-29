@@ -37,8 +37,19 @@ logo = logo.replace("=", f"{RED}={logoCOLOR}")
 
 logo = logo.replace("*", f"{DARK_GRAY_EX}*{logoCOLOR}")
 
+TG_CHANNEL_URL = "https://t.me/+FqNdm-eBaus0OWRh"
+TG_LINK = f"\033]8;;{TG_CHANNEL_URL}\033\\{LIGHT_BLUE_EX}{UNDERLINE}Telegram Channel{RESET}\033]8;;\033\\"
+
 def printBanner():
     try:
         colorPrint(BOLD, BLINK, logo, RESET)
     except:
         colorPrint(BOLD, logo, RESET)
+
+    colorPrint(YELLOW, f"+------------------------------------------------------------------------------------------------------------------+")
+    colorPrint(LIGHT_YELLOW_EX, BOLD, "[WEB] Use on Mobile & PC — Zero Setup:")
+    colorPrint(LIGHT_YELLOW_EX, " • ", RED, "Private:", LIGHT_YELLOW_EX, " Collaborated posts & 20-80 following list")
+    colorPrint(LIGHT_YELLOW_EX, " • ", GREEN, "Public:", LIGHT_YELLOW_EX, " Anonymous stories")
+    colorPrint(LIGHT_YELLOW_EX, " • ", TG_LINK, LIGHT_YELLOW_EX, " -> ", CYAN, TG_CHANNEL_URL)
+    colorPrint(YELLOW, f"+------------------------------------------------------------------------------------------------------------------+\n")
+    print("\n")
