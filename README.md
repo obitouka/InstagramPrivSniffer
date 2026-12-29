@@ -32,7 +32,7 @@
 > [!TIP]
 > **Skip PC setup — run instantly on Mobile or PC with zero downloads and get extra features.**
 
-| Feature | Web & Mobile Version | CLI Mode (PC) |
+| Feature | Web Version | CLI Version (PC) |
 | :--- | :--- | :--- |
 | **Platform** | Mobile & PC | PC Only |
 | **Setup** | Zero setup — join **[Telegram Channel](https://t.me/+FqNdm-eBaus0OWRh)** | See **[CLI Installation](#cli-installation)** |
