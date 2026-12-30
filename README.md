@@ -27,19 +27,26 @@
 
 ---
 
-## Web Version (Zero Setup)
+## About
+First ever tool to view **"Insta private account posts"** that too without login — CLI Edition.
+  - Assist Cyber investigators to view private account posts which is revealed via collaborating with public account.
+  - Download & save media
+
+<br>
+
+## Available Editions
 
 > [!TIP]
-> **Skip PC setup — run instantly on Mobile or PC with zero downloads and get extra features.**
+> **Run Web Edition & skip PC setup — run instantly on Mobile or PC with zero downloads, insta login and get extra features.**
 
-| Feature | Web Version | CLI Version |
+| Feature | Web Edition | CLI Edition |
 | :--- | :--- | :--- |
 | **Platform** | Mobile & PC | PC Only |
-| **Setup** | Zero setup — join **[Telegram Channel](https://t.me/+FqNdm-eBaus0OWRh)** | See **[CLI Installation](#cli-installation)** |
-| **Private Profiles** | Collaborated posts & **20–80 following list** | Collaborated posts only |
-| **Public Profiles** | **Anonymous stories** | Not supported |
-| **Demerit** | Runs only on Sat & Sun | **Run anytime** |
-
+| **Setup** | Zero setup | Installation required |
+| **Private Account** | Collaborated posts & **20–80 <br> following/follower list** | Collaborated posts only |
+| **Public Account** | **Stories** | Not supported |
+| **Availability** | Sat & Sun | **Run anytime** |
+| **Get Started** | Join **[Telegram Channel](https://t.me/+FqNdm-eBaus0OWRh)** | See **[CLI Installation](#cli-installation)** |
 
 <br>
 
